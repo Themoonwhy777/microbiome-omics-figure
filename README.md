@@ -135,3 +135,40 @@ References cover analysis patterns, figure types, layout and colour, journal exp
 The skill assists research and figure production; it does not replace independent judgment about the data, statistics or biological interpretation. Do not invent missing quantitative results, and distinguish predicted functions, associations and causal claims. Before submission, verify sources, units, numbers, legends and current journal requirements, and inspect the final exports.
 
 This content is **v1.0.0**. See [CHANGELOG.md](CHANGELOG.md) and [RELEASE.json](RELEASE.json) for release information.
+
+
+## 安装、环境检查与许可 / Installation, environment check and license
+
+### 中文
+
+**获取。** 通过 Code → Download ZIP 获取仓库并解压，保留整个 `microbiome-omics-figure` 目录及其 `SKILL.md`、`scripts`、`references`、`assets` 等子目录。
+
+**安装。** Codex：将完整目录放入个人的 `~/.agents/skills/microbiome-omics-figure/`，或当前项目的 `.agents/skills/microbiome-omics-figure/`。Claude Code：对应放入 `~/.claude/skills/microbiome-omics-figure/` 或项目的 `.claude/skills/microbiome-omics-figure/`。最终路径中应直接包含 `SKILL.md`，不要多套一层目录。Windows 用户以自己的主目录替代 `~`。
+
+**加载。** 重新打开相关工具或会话，并在技能列表中确认 `microbiome-omics-figure` 可用；也可在请求中明确指定该技能。路径与加载行为可能随工具版本变化，参见 [Codex 文档](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) 和 [Claude Code 文档](https://code.claude.com/docs/en/skills#where-skills-live)。
+
+**环境与最小检查。** 仅阅读和规划不一定需要运行脚本；实际分析和出图需要 R，并按所选脚本准备依赖。仓库的环境检查将 `ggplot2`、`ComplexHeatmap`、`vegan`、`ape`、`ggtree`、`patchwork`、`cowplot`、`ggrepel`、`circlize` 列为必需；其中 `ComplexHeatmap` 和 `ggtree` 来自 Bioconductor，其余通常来自 CRAN。其他推荐和可选 R 包及 Python 后端包见检查脚本；不同图形任务的实际需求可能不同。
+
+在仓库根目录运行 `Rscript scripts/check_figure_env.R`。
+
+输出 `PASS` 表示该脚本列出的必需 R 包可用；`FAIL` 会列出缺失项，`WARN` 提示推荐或可选包缺失。检查不会自动安装依赖，也不等于验证具体数据与图形结果；运行具体模板前仍需核对输入、统计口径与输出。
+
+**许可。** 本仓库采用 [MIT License](LICENSE)：允许使用、修改、再分发及商业使用，副本或实质部分须保留版权与许可声明；按原样提供，不作保证。外部论文、数据、字体和依赖软件仍遵循其各自许可。
+
+### English
+
+1. Download the repository via **Code → Download ZIP** and extract it. Keep the entire `microbiome-omics-figure` folder, including `SKILL.md`, `scripts`, `references` and `assets`.
+2. For Codex, place that folder at `~/.agents/skills/microbiome-omics-figure/` for personal use or `.agents/skills/microbiome-omics-figure/` in a project. For Claude Code, use `~/.claude/skills/microbiome-omics-figure/` or the project's `.claude/skills/microbiome-omics-figure/`. `SKILL.md` must be directly inside the skill folder, without an extra nested folder. On Windows, substitute your home directory for `~`.
+3. Reopen the tool or session and check that `microbiome-omics-figure` appears in its skill list; you can also name the skill in a request. Paths and discovery may change with tool versions: see the [Codex docs](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) and [Claude Code docs](https://code.claude.com/docs/en/skills#where-skills-live).
+
+**Environment and minimal check.** Reading and planning do not necessarily require running scripts. Analysis and figure production require R and the dependencies for the chosen scripts. The included environment checker lists `ggplot2`, `ComplexHeatmap`, `vegan`, `ape`, `ggtree`, `patchwork`, `cowplot`, `ggrepel` and `circlize` as required. `ComplexHeatmap` and `ggtree` are from Bioconductor; the others are generally from CRAN. See the checker for recommended and optional R and Python packages; actual needs vary by task.
+
+From the repository root, run:
+
+```sh
+Rscript scripts/check_figure_env.R
+```
+
+`PASS` means the checker's required R packages are available; `FAIL` lists missing required packages and `WARN` reports missing recommended or optional packages. The check does not install anything or validate a particular dataset or figure. Check inputs, statistical definitions and outputs before using a template.
+
+**License.** This repository is under the [MIT License](LICENSE): use, modification, redistribution and commercial use are permitted, with the copyright and license notice retained in copies or substantial portions. It is provided as is, without warranty. External papers, data, fonts and dependencies remain subject to their own licenses.
