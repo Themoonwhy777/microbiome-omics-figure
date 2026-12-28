@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "default_direction": "omics_evidence_narrative",
+  "profile_status": "Design defaults; only nature-production text sizes are sourced from the checked Nature guide.",
+  "font_family": "Arial",
+  "profiles": {
+    "omics": {"body_pt": 7.5, "title_pt": 8, "tag_pt": 9, "tag_case": "upper"},
+    "nature-production": {"body_pt": 7, "title_pt": 7, "tag_pt": 8, "tag_case": "lower"}
+  },
+  "geometry": {"axis_mm": 0.22, "tick_mm": 0.20, "data_line_mm": 0.30, "margin_mm": 2},
+  "neutral": {
+    "ink": "#22272B", "axis": "#555B60", "context": "#969DA3",
+    "other": "#C8CCD0", "missing": "#F0F1F2", "background": "#FFFFFF"
+  },
+  "categorical": ["#0072B2", "#D55E00", "#009E73", "#CC79A7", "#56B4E9", "#E69F00"],
+  "categorical_provenance": "Selected and reordered Okabe-Ito colors; check actual mark geometry and redundant encodings.",
+  "sequential": {"name": "cividis", "direction": 1},
+  "diverging": {"negative": "#3B6FB6", "center": "#F7F7F5", "positive": "#B84A4A"}
+}

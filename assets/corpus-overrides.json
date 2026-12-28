@@ -1,0 +1,50 @@
+{
+  "sha256:46d75462c01df76d4e0c459f268325e238eac51955a16eb65209ffa3aaead1dc": {
+    "title": "A gene transfer event suggests a long-term partnership between eustigmatophyte algae and a novel lineage of endosymbiotic bacteria",
+    "doi": "10.1038/s41396-018-0177-y",
+    "journal": "ISME Journal",
+    "year": "2018"
+  },
+  "sha256:23ff78814bcb01b1f55c538b110bb1626c6d83d55a7fa68809e3ce2fa7584747": {
+    "title": "Horizontal gene transfer and adaptive evolution in bacteria",
+    "doi": "10.1038/s41579-021-00650-4",
+    "journal": "Nature Reviews Microbiology",
+    "year": "2022"
+  },
+  "sha256:2991812ca2012873566930947583d61847c2119224e5b794bc4c484f7701bad7": {
+    "title": "A bacterial genome and culture collection of gut microbial in weanling piglet",
+    "doi": "10.1128/spectrum.02417-21",
+    "journal": "Microbiology Spectrum",
+    "year": "2022"
+  },
+  "sha256:a752d116fa7fb23be10e2bc63b0eca480a1c247228d8acda44e87c0d70392a75": {
+    "title": "Revealing General Patterns of Microbiomes That Transcend Systems Potential and Challenges of Deep Transfer Learning",
+    "doi": "10.1128/msystems.01058-21",
+    "journal": "mSystems",
+    "year": "2022"
+  },
+  "sha256:d4f8c6b77d7918a06af588c5d89a47338d029e568caae8596d392917f7480ee4": {
+    "title": "Machine learning enables prediction of metabolic system evolution in bacteria",
+    "doi": "10.1126/sciadv.adc9130",
+    "journal": "Science Advances",
+    "year": "2023"
+  },
+  "sha256:d0ed01b160f81a9f7265d3b4bd1d34b9d952b168c34bd4fe15bbb4db19e00243": {
+    "title": "The CIAMIB: a large and metabolically diverse collection of inflammation-associated bacteria from the murine gut",
+    "doi": "10.1128/mbio.02949-21",
+    "journal": "mBio",
+    "year": "2022"
+  },
+  "sha256:5fef9d00d1b1e7690f62a8c8feae1ed4b8536f96fbbe525d0ec24b24747fb334": {
+    "title": "Machine learning identifies key metabolic reactions in bacterial growth on different carbon sources",
+    "doi": "10.1038/s44320-024-00017-w",
+    "journal": "Molecular Systems Biology",
+    "year": "2024"
+  },
+  "sha256:024582022662fa61db508068b108862976725ec113ebe9f74887671ec21d8ff4": {
+    "title": "Predicting metabolic modules in incomplete bacterial genomes with MetaPathPredict",
+    "doi": "10.7554/eLife.85749",
+    "journal": "eLife",
+    "year": "2024"
+  }
+}

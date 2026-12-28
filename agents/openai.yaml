@@ -1,0 +1,4 @@
+interface:
+  display_name: "Microbiome Omics Figure"
+  short_description: "Deepen omics analyses and design linked manuscript figures"
+  default_prompt: "Use $microbiome-omics-figure to analyze my data for a manuscript figure, check the strongest competing explanation, link main and supplementary panels, and inspect the final export."
